@@ -1,0 +1,20 @@
+.btn2{
+
+    margin-left: 648px;
+       width: 333px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 6px;
+    text-align: center;
+    align-items: center;
+    margin-top: 8px;
+    background-color: #EDE4FF;
+    border: none;
+    font-size: 13px;
+  font-weight: 700;
+  line-height: 1;          
+  text-align: center;
+  letter-spacing: 0.2px;
+  color: white;
+
+}

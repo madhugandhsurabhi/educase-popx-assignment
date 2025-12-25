@@ -1,0 +1,68 @@
+.heading {
+  margin-top: 74px;
+  text-align: center;
+  margin-right: 93px;
+}
+
+.signin {
+  display: flex;
+  margin-left: 647px;
+
+
+  padding-top: 3px;
+  line-height: 2.5;
+  
+  
+  
+}
+
+#para2 {
+  margin-left: 172px;
+  margin-right: 195px;
+  text-align: center;
+  line-height: 0.3;
+  margin-right: 205px;
+  font-weight: 700;
+  color: darkgray;
+}
+#para3 {
+  margin-left: 166px;
+  margin-right: 195px;
+  text-align: center;
+  line-height: 0.5;
+  margin-right: 205px;
+  font-weight: 700;
+  color: darkgray;
+}
+
+
+.login{
+        line-height: 0.1;
+
+}
+
+/* input{
+        width: 294px;
+        border: 2px solid lightgrey;
+        
+        border-radius: 6px;
+} */
+
+/* .form-group{
+    display: flex;
+    flex-direction: column;
+} */
+
+label{
+    color: blueviolet;
+    font-size: 14px;
+    font-weight: 400;
+    font-style: inherit;
+}
+
+.signin input{
+     width: 294px;
+        border: 2px solid grey;
+        
+        border-radius: 6px;
+}
